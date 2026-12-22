@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+<title id="title">Codyssey Linux Lab 4-3 · Service Monitor</title><desc id="desc">A heartbeat on a monitoring screen, with a live indicator.</desc>
+<defs>
+ <linearGradient id="base"><stop stop-color="#081522"/><stop offset="1" stop-color="#0f2036"/></linearGradient>
+ <linearGradient id="side" x2="1" y2="1"><stop stop-color="#864519"/><stop offset="1" stop-color="#0b162a"/></linearGradient>
+ <linearGradient id="face" x2=".6" y2="1"><stop stop-color="#ffc45c"/><stop offset=".7" stop-color="#864519"/><stop offset="1" stop-color="#081427"/></linearGradient>
+ <linearGradient id="paper" x2=".8" y2="1"><stop stop-color="white"/><stop offset="1" stop-color="#ffc45c"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#ffc45c" stop-opacity=".25"/><stop offset="1" stop-color="#ffc45c" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.45" fill="#ffc45c" opacity=".32"/></pattern>
+</defs>
+<rect width="1200" height="320" rx="20" fill="url(#base)"/>
+<rect x="695" width="502" height="317" fill="url(#grid)" rx="18"/>
+<ellipse cx="925" cy="157" rx="296" ry="235" fill="url(#glow)"/>
+<g stroke="#ffc45c" fill="none" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+ <path opacity=".36" stroke-width="1.4" d="M741 100L910 20L1124 99V223L953 300L741 222Z M705 246L1155 56M707 67L1160 250" stroke-dasharray="5 7"/>
+ <path d="M741 91v18m-9-9h18M1124 214v18m-9-9h18M1070 38v14m-7-7h14M784 268v14m-7-7h14"/>
+ <g transform="translate(760 9)"><path d="M90 253L184 224L232 242L139 272Z" fill="url(#face)"/><path d="M90 253V262L139 282L232 251V242L139 272Z" fill="#864519"/>
+<path d="M128 193V249L161 258L189 249V188Z" fill="url(#side)"/>
+<path d="M29 78L46 85V247L27 236Q21 234 21 222V92Q21 78 29 78Z M29 78L254 11Q261 8 267 12L283 21L47 90Z" fill="url(#face)"/>
+<g transform="matrix(1 -.3 0 1 43 86)">
+<rect width="246" height="164" rx="11" fill="url(#side)" stroke-width="3"/>
+<rect x="12" y="11" width="222" height="131" rx="5" stroke-width="1.5" fill="#081427"/>
+<path d="M24 46h199M24 76h199M24 106h199M40 21v111M71 21v111M102 21v111M133 21v111M164 21v111M195 21v111" stroke-width="1" opacity=".3"/>
+<path d="M20 87h45l18-38 21 72 32-101 21 78 14-29 12 18h43" stroke="#ffc45c" stroke-width="6"/>
+<path d="M22 153h28" stroke="#fff1b9" stroke-width="4"/><circle cx="225" cy="153" r="3" fill="#fff1b9"/>
+</g>
+<circle cx="267" cy="210" r="45" fill="#081427" stroke="#081427" stroke-width="10"/><circle cx="267" cy="210" r="43" stroke-width="6" fill="url(#side)"/><path d="M267 180v30l20 11" stroke="#fff1b9" stroke-width="7"/><circle cx="267" cy="210" r="5" fill="#fff1b9"/></g>
+ <path d="M58 58l10 10-10 10m18 0h13" stroke-width="5" />
+</g>
+<g font-family="Arial, Helvetica, sans-serif">
+ <text x="110" y="76" font-weight="bold" font-size="23" letter-spacing="3.5" fill="#ffc45c">CODYSSEY   /   LINUX LAB</text>
+ <text x="52" y="181" font-size="77" font-weight="bold" letter-spacing="-3" fill="#f5fbff">Service Monitor</text>
+ <g fill="#ffc45c"><rect x="57" y="233" width="15" height="23" rx="2" opacity=".24"/><rect x="79" y="233" width="15" height="23" rx="2" opacity=".24"/><rect x="101" y="233" width="15" height="23" rx="2" opacity="1"/><rect x="123" y="233" width="15" height="23" rx="2" opacity=".24"/></g>
+ <text x="162" y="254" font-family="Consolas,monospace" font-weight="bold" font-size="27" fill="#fff1b9">4-3</text>
+ <path d="M238 230v30" stroke="#596879" stroke-width="2"/>
+ <text x="263" y="254" font-size="26" fill="#d4e0ed" letter-spacing="1.2">Bash   /   cron   /   awk</text>
+</g>
+</svg>
